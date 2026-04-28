@@ -12,6 +12,8 @@ async function main(){
             name: "akshita"
         }
     })
+
+    console.log("Hello world");
 }
 
 main()
